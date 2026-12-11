@@ -1,25 +1,32 @@
 
-# KeysetPaginationRequestParameters
+# FrontdeskEffectiveFeature
 
-For details on pagination please head over to the [pagination documentation](https://www.ory.com/docs/ecosystem/api-design#pagination).
 
 ## Properties
 
 Name | Type
 ------------ | -------------
-`page_size` | number
-`page_token` | string
+`additional_price` | number
+`additional_price_unit` | string
+`boolean_usage` | boolean
+`included_usage` | number
+`source` | string
+`string_usage` | string
 
 ## Example
 
 ```typescript
-import type { KeysetPaginationRequestParameters } from '@ory/client-fetch'
+import type { FrontdeskEffectiveFeature } from '@ory/client-fetch'
 
 // TODO: Update the object below with actual values
 const example = {
-  "page_size": null,
-  "page_token": null,
-} satisfies KeysetPaginationRequestParameters
+  "additional_price": null,
+  "additional_price_unit": null,
+  "boolean_usage": null,
+  "included_usage": null,
+  "source": null,
+  "string_usage": null,
+} satisfies FrontdeskEffectiveFeature
 
 console.log(example)
 
@@ -28,7 +35,7 @@ const exampleJSON: string = JSON.stringify(example)
 console.log(exampleJSON)
 
 // Parse the JSON string back to an object
-const exampleParsed = JSON.parse(exampleJSON) as KeysetPaginationRequestParameters
+const exampleParsed = JSON.parse(exampleJSON) as FrontdeskEffectiveFeature
 console.log(exampleParsed)
 ```
 

@@ -1,30 +1,30 @@
 
-# RFC6749ErrorJson
+# FrontdeskOverrideValue
 
 
 ## Properties
 
 Name | Type
 ------------ | -------------
-`error` | string
-`error_debug` | string
-`error_description` | string
-`error_hint` | string
-`status_code` | number
+`additional_price` | number
+`additional_price_unit` | string
+`boolean_usage` | boolean
+`included_usage` | number
+`string_usage` | string
 
 ## Example
 
 ```typescript
-import type { RFC6749ErrorJson } from '@ory/client-fetch'
+import type { FrontdeskOverrideValue } from '@ory/client-fetch'
 
 // TODO: Update the object below with actual values
 const example = {
-  "error": null,
-  "error_debug": null,
-  "error_description": null,
-  "error_hint": null,
-  "status_code": null,
-} satisfies RFC6749ErrorJson
+  "additional_price": null,
+  "additional_price_unit": null,
+  "boolean_usage": null,
+  "included_usage": null,
+  "string_usage": null,
+} satisfies FrontdeskOverrideValue
 
 console.log(example)
 
@@ -33,7 +33,7 @@ const exampleJSON: string = JSON.stringify(example)
 console.log(exampleJSON)
 
 // Parse the JSON string back to an object
-const exampleParsed = JSON.parse(exampleJSON) as RFC6749ErrorJson
+const exampleParsed = JSON.parse(exampleJSON) as FrontdeskOverrideValue
 console.log(exampleParsed)
 ```
 
